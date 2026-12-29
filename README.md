@@ -1,4 +1,4 @@
-# -Applied-Bioinformatics-and-Structural-Analysis
+# Applied Bioinformatics and Structural Analysis
 Practical workflow and final project covering sequence analysis, phylogenetics, protein characterization, structural bioinformatics, validation and interpretation of results. 
 
 ## Overview
