@@ -6,4 +6,4 @@
 
 <img width="545" height="323" alt="image" src="https://github.com/user-attachments/assets/73f8b902-e1b6-4757-8a7e-e486d02479a6" />
 
-*Figure 1 - 3D Structural representation for Pseudomonas putida KT2440 (PDB_ID_2GJG). Reproduced from open source PDB database- https://doi.org/10.2210/pdb2GJG/pdb*
+*Figure 1 - 3D Structural representation for PilZ protein isolated from Pseudomonas putida KT2440 (PDB_ID_2GJG). Reproduced from open source PDB database- https://doi.org/10.2210/pdb2GJG/pdb*
