@@ -16,6 +16,6 @@ This bacterium intrigues me because of its remarkable property of bioremediation
 - **Total bp of DNA:** 6,181,873 bp
 
 ## Objective of Study
-The objective of this workflow is to explore the National Center for Biotechnology Information (NCBI) database and understand its major biological.
+The objective of this workflow is to explore the National Center for Biotechnology Information (NCBI) database and understand its major biological significances.
 
-Here, I have retrieved the nucleotide sequence of the whole genome of *Pseudomonas putida* KT2440.
+Here, I have retrieved the nucleotide sequence of the whole genome of *Pseudomonas putida* KT2440 in FASTA and Genbank file formats.
