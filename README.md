@@ -7,15 +7,15 @@ This repository contains In silico characterization of PilZ domain-containing pr
 This Project is designed on the basis of hands on computational and structural biology concepts and focuses entirely on practical analysis workflows.
 
 ## Objectives
--To understand the basic concepts of bioinformatics and how computational tools are used to study biological data.
--To learn how to retrieve and handle biological sequences and records from public databases such as NCBI, PDB, SwissProt and UniProt.
--To perform sequence analysis using, including similarity searches and pairwise and multiple sequence alignment.
--To characterize proteins by studying their physicochemical properties, domains and motifs.
--To learn how functional annotation is done, and to understand why annotations differ between databases.
--To construct and interpret phylogenetic trees in order to study evolutionary relationships.
--To explore protein structures using PDB and structure prediction tools such as AlphaFold.
--To visualize and compare 3D structures with molecular visualization software.
--To Interpret results and their functional relationship.
+- To understand the basic concepts of bioinformatics and how computational tools are used to study biological data.
+- To learn how to retrieve and handle biological sequences and records from public databases such as NCBI, PDB, SwissProt and UniProt.
+- To perform sequence analysis using, including similarity searches and pairwise and multiple sequence alignment.
+- To characterize proteins by studying their physicochemical properties, domains and motifs.
+- To learn how functional annotation is done, and to understand why annotations differ between databases.
+- To construct and interpret phylogenetic trees in order to study evolutionary relationships.
+- To explore protein structures using PDB and structure prediction tools such as AlphaFold.
+- To visualize and compare 3D structures with molecular visualization software.
+- To Interpret results and their functional relationship.
 
 ## Workflow
 ```mermaid
